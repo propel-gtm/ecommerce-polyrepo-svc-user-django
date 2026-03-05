@@ -158,7 +158,7 @@ class UserDetailView(generics.RetrieveAPIView):
     queryset = User.objects.all()
     serializer_class = UserSerializer
     permission_classes = [permissions.IsAdminUser]
-    lookup_field = 'id'
+    lookup_field = 'email'
 
 
 class HealthCheckView(APIView):
