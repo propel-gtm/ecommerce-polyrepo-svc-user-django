@@ -21,5 +21,5 @@ urlpatterns = [
 
     # Admin endpoints
     path('users/', views.UserListView.as_view(), name='user_list'),
-    path('users/<uuid:id>/', views.UserDetailView.as_view(), name='user_detail'),
+    path('users/<str:id>/', views.UserDetailView.as_view(), name='user_detail'),
 ]
