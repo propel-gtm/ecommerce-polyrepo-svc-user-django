@@ -147,7 +147,7 @@ CORS_ALLOWED_ORIGINS = os.getenv(
 CORS_ALLOW_CREDENTIALS = True
 
 # gRPC Settings
-GRPC_PORT = int(os.getenv('GRPC_PORT', 50051))
+GRPC_PORT = int(os.getenv('GRPC_PORT', 50061))
 
 # Logging
 LOGGING = {
